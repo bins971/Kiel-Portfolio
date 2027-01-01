@@ -1480,7 +1480,7 @@ h4 {
 .guide-fab {
   position: fixed;
   right: clamp(1rem, 2.5vw, 1.75rem);
-  bottom: clamp(1rem, 2.5vw, 1.75rem);
+  bottom: clamp(4.75rem, 6.5vw, 5.25rem);
   z-index: 950;
   display: inline-flex;
   align-items: center;
