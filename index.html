@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiel Vincent Alpapara | Full-Stack Developer</title>
+  <meta name="description"
+    content="Portfolio of Kiel Vincent Alpapara, a junior full-stack software developer in Las Piñas City, Philippines building web applications with React, Node.js, PostgreSQL, and Android/Kotlin." />
+
+  <!-- Distinctive Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script>
+    // Apply saved theme before first paint to prevent flash
+    (function () {
+      try {
+        const saved = localStorage.getItem('kiel-portfolio-theme');
+        if (saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Sticky Architectural Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Kiel Alpapara Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Kiel Alpapara</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#work" class="nav-link">Work</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-secondary btn-sm nav-guide-btn" data-open-guide="overview"
+          aria-label="Open Portfolio Guide">
+          <span>Ask Guide</span>
+          <kbd class="kbd-hint">K</kbd>
+        </button>
+
+        <a href="Kiel Cv.pdf" download class="btn btn-primary btn-sm nav-resume-btn">
+          <span>Resume</span>
+          <span class="btn-arrow-up" aria-hidden="true">↗</span>
+        </a>
+
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Switch color theme" title="Toggle theme">
+          <i class="fa-regular fa-moon" id="theme-icon" aria-hidden="true"></i>
+        </button>
+
+        <button type="button" class="btn-icon menu-toggle" id="menu-open" aria-label="Open menu"
+          aria-expanded="false" aria-controls="mobile-drawer">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="menu-backdrop"></div>
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <div>
+        <div class="mobile-drawer-top">
+          <span class="brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span>Kiel Alpapara</span>
+          </span>
+          <button type="button" class="btn-icon" id="menu-close" aria-label="Close menu">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <ul class="mobile-nav-list">
+          <li><a href="#work" class="mobile-nav-link">Selected Work <span>→</span></a></li>
+          <li><a href="#about" class="mobile-nav-link">About &amp; Stack <span>→</span></a></li>
+          <li><a href="#services" class="mobile-nav-link">Services <span>→</span></a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact <span>→</span></a></li>
+        </ul>
+      </div>
+
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-accent" data-open-guide="overview">
+          Ask about Kiel
+        </button>
+        <a href="Kiel Cv.pdf" download class="btn btn-secondary">
+          Download Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Las Piñas, PH · Open to Junior Full-Stack &amp; Freelance</span>
+          </div>
+
+          <h1 class="hero-title">
+            Full-stack developer building
+            <span class="editorial-italic">practical</span>
+            web &amp; mobile software.
+          </h1>
+
+          <p class="hero-summary">
+            I'm Kiel Vincent Alpapara, a Computer Science and developer building real web and
+            mobile apps with React, Node.js, PostgreSQL, and Kotlin. I handle everything from user auth
+            and backend APIs to clean, responsive UI.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary btn-lg">
+              <span>Explore Work</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+
+            <button type="button" class="btn btn-secondary btn-lg" data-open-guide="overview">
+              <span>Ask about Kiel</span>
+            </button>
+
+            <a href="#contact" class="btn btn-ghost btn-lg">
+              <span>Get in Touch</span>
+              <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div>
+              <span class="meta-label">Core Stack</span>
+              <span class="meta-value">React · Node · PostgreSQL</span>
+            </div>
+            <div>
+              <span class="meta-label">Live Deployments</span>
+              <span class="meta-value">X-Icon Garage &amp; Budget App</span>
+            </div>
+            <div>
+              <span class="meta-label">Education</span>
+              <span class="meta-value">BS CS · CvSU Bacoor</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-portrait-frame" aria-label="Portrait of Kiel Vincent Alpapara">
+          <div class="hero-portrait-media">
+            <img src="images/profile.jpg" alt="Portrait of Kiel Vincent Alpapara" />
+          </div>
+          <div class="hero-portrait-caption">
+            <div>
+              <div class="portrait-name">Kiel Vincent B. Alpapara</div>
+              <div class="portrait-sub">Software Developer · UI/UX</div>
+            </div>
+            <button type="button" class="btn btn-secondary btn-sm" data-open-guide="about">
+              Quick Bio
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-heading-group">
+            <span class="eyebrow">01 / Selected Work</span>
+            <h2 class="section-title">Shipped apps &amp; technical builds.</h2>
+          </div>
+
+          <div class="segmented-control" role="group" aria-label="Filter projects by category" id="project-filters">
+            <button type="button" class="seg-btn is-active" data-filter="all" aria-pressed="true">
+              All <span class="seg-count">8</span>
+            </button>
+            <button type="button" class="seg-btn" data-filter="fullstack" aria-pressed="false">
+              Full-Stack <span class="seg-count">3</span>
+            </button>
+            <button type="button" class="seg-btn" data-filter="mobile" aria-pressed="false">
+              Mobile &amp; BLE <span class="seg-count">2</span>
+            </button>
+            <button type="button" class="seg-btn" data-filter="frontend" aria-pressed="false">
+              Frontend <span class="seg-count">2</span>
+            </button>
+            <button type="button" class="seg-btn" data-filter="games" aria-pressed="false">
+              Games <span class="seg-count">1</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Flagship Deployed Projects (2-Column Asymmetric Emphasis) -->
+        <div class="featured-grid" id="featured-projects">
+          <article class="project-card project-card--featured reveal" data-category="fullstack">
+            <div class="project-media">
+              <img src="https://x-icon-garage.up.railway.app/assets/logo_clean-x7343fg7.png"
+                alt="X-Icon Garage web application branding"
+                style="object-fit: contain; padding: 1.5rem; background: #161616;" />
+              <span class="project-badge project-badge--live">Live on Railway</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <h3 class="project-title">X-Icon Garage</h3>
+                <span class="project-cat">Full-Stack</span>
+              </div>
+              <p class="project-desc">
+                Production automotive service platform combining customer booking workflows,
+                role-based access control, JWT authentication, and garage operations management.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>PostgreSQL</li>
+                <li>RBAC / JWT</li>
+                <li>Railway</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://x-icon-garage.up.railway.app" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm">
+                  <span>Live App</span>
+                  <span class="btn-arrow-up" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/bins971/X-Icon-Garage.git" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Code</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm btn-ask" data-open-guide="project:x-icon">
+                  Brief →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card--featured reveal" data-category="fullstack">
+            <div class="project-media">
+              <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=900&auto=format&fit=crop"
+                alt="Financial planning and budget analytics workspace" loading="lazy" />
+              <span class="project-badge project-badge--live">Live on Railway</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <h3 class="project-title">Smart Expense Tracker &amp; Budget Advisor</h3>
+                <span class="project-cat">Full-Stack</span>
+              </div>
+              <p class="project-desc">
+                Full-stack personal finance web app tracking daily expenses, visualizing spending habits,
+                and generating actionable budget recommendations backed by REST APIs.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>MongoDB</li>
+                <li>REST API</li>
+                <li>Railway</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://smart-expense-tracker-and-budget-advisor-system-production.up.railway.app"
+                  target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  <span>Live App</span>
+                  <span class="btn-arrow-up" aria-hidden="true">↗</span>
+                </a>
+                <a href="https://github.com/bins971/Smart-Expense-Tracker-and-Budget-Advisor-System.git"
+                  target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Code</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm btn-ask" data-open-guide="project:expense">
+                  Brief →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Selected Builds (3-Column Grid) -->
+        <div class="project-grid" id="more-projects">
+          <article class="project-card reveal" data-category="mobile">
+            <div class="project-media">
+              <img src="https://images.unsplash.com/photo-1546146830-2cca9512c68e?q=80&w=800&auto=format&fit=crop"
+                alt="Mobile translation and language interface" loading="lazy" />
+              <span class="project-badge">Android</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <h3 class="project-title">Hybrid Android Translator</h3>
+                <span class="project-cat">Mobile</span>
+              </div>
+              <p class="project-desc">
+                Multilingual speech-to-text and text-to-speech Android app with automatic online and
+                offline engine switching.
+              </p>
+              <ul class="tech-list">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>OpenAI API</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://github.com/bins971/Translator.git" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Source</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm btn-ask" data-open-guide="project:translator">
+                  Brief →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="mobile">
+            <div class="project-media project-media--code" aria-label="TypeScript BLE service architecture preview">
+              <div class="code-banner-top">
+                <span>ble-service.ts</span>
+                <span>Native / Web BLE</span>
+              </div>
+              <div class="code-banner-snippet">
+                <div><span class="tok-accent">export class</span> BleService {</div>
+                <div>&nbsp;&nbsp;<span class="tok-pro">scanDevices</span>(serviceUUID: string)</div>
+                <div>&nbsp;&nbsp;<span class="tok-pro">subscribeGatt</span>(charId: string)</div>
+                <div>}</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <h3 class="project-title">BLE Service Library</h3>
+                <span class="project-cat">Library</span>
+              </div>
+              <p class="project-desc">
+                Reusable TypeScript Bluetooth Low Energy service layer unifying device discovery,
+                connection management, and characteristic streams across Native and Web BLE.
+              </p>
+              <ul class="tech-list">
+                <li>TypeScript</li>
+                <li>Web BLE</li>
+                <li>Native BLE</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://github.com/bins971" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm btn-ask" data-open-guide="project:ble">
+                  Brief →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-media">
+              <img src="images/PROJECT 1.png" alt="SH4RP Streetwear e-commerce storefront screenshot" loading="lazy" />
+              <span class="project-badge">E-Commerce</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <h3 class="project-title">SH4RP Streetwear</h3>
+                <span class="project-cat">Full-Stack</span>
+              </div>
+              <p class="project-desc">
+                Streetwear e-commerce platform with collection filtering, product views, and dynamic
+                shopping cart state.
+              </p>
+              <ul class="tech-list">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>MongoDB</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://github.com/bins971" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm btn-ask" data-open-guide="project:sh4rp">
+                  Brief →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="frontend">
+            <div class="project-media">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop"
+                alt="Aurum Coffee Shop website aesthetic" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <h3 class="project-title">Aurum Coffee Shop</h3>
+                <span class="project-cat">Frontend</span>
+              </div>
+              <p class="project-desc">
+                Responsive brand website for a specialty café focused on typography, warm visual pacing,
+                and mobile usability.
+              </p>
+              <ul class="tech-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://github.com/bins971/Coffee__Shop.git" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Source</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm btn-ask" data-open-guide="project:coffee">
+                  Brief →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="frontend">
+            <div class="project-media">
+              <img src="https://images.unsplash.com/photo-1587620962725-abab7fe55159?q=80&w=800&auto=format&fit=crop"
+                alt="Speed Type browser typing application" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <h3 class="project-title">Speed Type</h3>
+                <span class="project-cat">Frontend</span>
+              </div>
+              <p class="project-desc">
+                Low-latency browser typing challenge with live WPM calculations, error highlighting,
+                and accuracy tracking.
+              </p>
+              <ul class="tech-list">
+                <li>JavaScript</li>
+                <li>HTML5</li>
+                <li>CSS3</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://github.com/bins971/Speed-Type.git" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Source</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm btn-ask" data-open-guide="project:speedtype">
+                  Brief →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="games">
+            <div class="project-media">
+              <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=800&auto=format&fit=crop"
+                alt="Retro arcade inspiration for Dodge the Creeps" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top-row">
+                <h3 class="project-title">Dodge the Creeps</h3>
+                <span class="project-cat">2D Game</span>
+              </div>
+              <p class="project-desc">
+                2D arcade survival game built with Godot Engine featuring dynamic wave spawning,
+                collision handling, and score progression.
+              </p>
+              <ul class="tech-list">
+                <li>Godot</li>
+                <li>GDScript</li>
+                <li>2D Physics</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://github.com/bins971/Dodge-the-Creeps-.git" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>Source</span>
+                </a>
+                <button type="button" class="btn btn-ghost btn-sm btn-ask" data-open-guide="project:dodge">
+                  Brief →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="work-footer-bar reveal">
+          <p>Want the full commit history or smaller experiments? Everything lives on GitHub.</p>
+          <a href="https://github.com/bins971" target="_blank" rel="noopener noreferrer"
+            class="btn btn-secondary btn-sm">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            <span>Browse @bins971</span>
+            <span class="btn-arrow-up" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Technical Stack -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-heading-group">
+            <span class="eyebrow">02 / Background</span>
+            <h2 class="section-title">Grounded engineering, clean interfaces.</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-story reveal">
+            <p>
+              I'm a <strong>junior full-stack developer</strong> based in Las Piñas City, currently
+              finishing my BS in Computer Science at Cavite State University (Bacoor).
+            </p>
+            <p>
+              Instead of stopping at school demos, I focus on getting real apps deployed and running.
+              I set up PostgreSQL and MongoDB databases, build REST APIs with JWT login and role-based
+              access, and connect them to clean React frontends or Kotlin Android apps.
+            </p>
+            <p>
+              My goal is straightforward: build software that works reliably and feels simple for the
+              people using it every day.
+            </p>
+
+            <ul class="facts-list" aria-label="Quick personal facts">
+              <li>
+                <span class="fact-key">Location</span>
+                <span class="fact-val">Las Piñas City, Philippines</span>
+              </li>
+              <li>
+                <span class="fact-key">Degree</span>
+                <span class="fact-val">BS Computer Science (2022 to Present)</span>
+              </li>
+              <li>
+                <span class="fact-key">Primary Focus</span>
+                <span class="fact-val">IT Roles &amp; Software Development</span>
+              </li>
+              <li>
+                <span class="fact-key">Availability</span>
+                <span class="fact-val">Junior Roles, IT Roles &amp; Freelance</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="about-tabs-panel reveal">
+            <div class="segmented-control" role="tablist" aria-label="Background details" id="about-tabs">
+              <button type="button" class="seg-btn is-active" role="tab" aria-selected="true"
+                aria-controls="pane-skills" data-tab="skills">
+                Technical Stack
+              </button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false"
+                aria-controls="pane-experience" data-tab="experience">
+                Experience
+              </button>
+              <button type="button" class="seg-btn" role="tab" aria-selected="false"
+                aria-controls="pane-education" data-tab="education">
+                Education
+              </button>
+            </div>
+
+            <div class="tab-pane is-active" id="pane-skills" role="tabpanel">
+              <div class="skill-groups">
+                <div class="skill-group">
+                  <h3>Languages</h3>
+                  <ul class="skill-tags">
+                    <li>JavaScript</li>
+                    <li>TypeScript</li>
+                    <li>Kotlin</li>
+                    <li>Python</li>
+                    <li>SQL</li>
+                  </ul>
+                </div>
+
+                <div class="skill-group">
+                  <h3>Frontend &amp; UI</h3>
+                  <ul class="skill-tags">
+                    <li>React</li>
+                    <li>HTML5 &amp; CSS3</li>
+                    <li>Responsive UI</li>
+                    <li>UI/UX Design</li>
+                  </ul>
+                </div>
+
+                <div class="skill-group">
+                  <h3>Backend &amp; Security</h3>
+                  <ul class="skill-tags">
+                    <li>Node.js</li>
+                    <li>Express</li>
+                    <li>REST APIs</li>
+                    <li>JWT Auth</li>
+                    <li>RBAC</li>
+                  </ul>
+                </div>
+
+                <div class="skill-group">
+                  <h3>Data, Mobile &amp; Tools</h3>
+                  <ul class="skill-tags">
+                    <li>PostgreSQL</li>
+                    <li>MongoDB</li>
+                    <li>Jetpack Compose</li>
+                    <li>Native / Web BLE</li>
+                    <li>Git &amp; Railway</li>
+                    <li>Postman</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-pane" id="pane-experience" role="tabpanel">
+              <ul class="timeline-list">
+                <li class="timeline-item">
+                  <div class="timeline-period">Ongoing</div>
+                  <h3>Freelance &amp; Independent Full-Stack Developer</h3>
+                  <div class="timeline-org">Custom Web &amp; Mobile Projects</div>
+                  <p>
+                    Build and deploy custom web apps and business tools, handling database design,
+                    REST APIs, user authentication, and live hosting on Railway.
+                  </p>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-period">2023 to Present</div>
+                  <h3>Full-Stack &amp; Mobile Systems</h3>
+                  <div class="timeline-org">X-Icon Garage, Expense Advisor, BLE &amp; Android</div>
+                  <p>
+                    Built complete applications covering booking platforms, budget tracking, Kotlin
+                    speech translation, and Bluetooth Low Energy libraries.
+                  </p>
+                </li>
+              </ul>
+            </div>
+
+            <div class="tab-pane" id="pane-education" role="tabpanel">
+              <ul class="timeline-list">
+                <li class="timeline-item">
+                  <div class="timeline-period">2022 to Present</div>
+                  <h3>Bachelor of Science in Computer Science</h3>
+                  <div class="timeline-org">Cavite State University, Bacoor</div>
+                  <p>
+                    Core coursework in algorithms, software engineering, databases, and full-stack
+                    web development.
+                  </p>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-period">2020 to 2022</div>
+                  <h3>Senior High School (ICT Track)</h3>
+                  <div class="timeline-org">Saint Francis of Assisi College, Las Piñas Campus</div>
+                  <p>
+                    Information and Communications Technology foundation in programming and web
+                    development.
+                  </p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services: Editorial Numbered Index -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-heading-group">
+            <span class="eyebrow">03 / Capabilities</span>
+            <h2 class="section-title">How I can help your team or project.</h2>
+          </div>
+        </div>
+
+        <div class="service-index reveal">
+          <article class="service-row">
+            <span class="service-num">01</span>
+            <h3 class="service-name">Full-Stack Web Apps</h3>
+            <div class="service-detail">
+              Production web systems with clean REST APIs, database architecture, user roles,
+              and live cloud deployment.
+              <ul class="service-deliverables">
+                <li>React</li>
+                <li>Node.js &amp; Express</li>
+                <li>PostgreSQL / MongoDB</li>
+                <li>JWT &amp; RBAC</li>
+              </ul>
+            </div>
+            <div class="service-action">
+              <a href="#contact" class="btn btn-secondary btn-sm" data-select-topic="Full-Stack Web App">
+                <span>Discuss</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-row">
+            <span class="service-num">02</span>
+            <h3 class="service-name">Frontend &amp; UI Design</h3>
+            <div class="service-detail">
+              Responsive, accessible interfaces built with clear hierarchy, thoughtful interactions,
+              and maintainable CSS/TypeScript.
+              <ul class="service-deliverables">
+                <li>Design Systems</li>
+                <li>Landing Pages</li>
+                <li>Dashboards</li>
+                <li>Mobile-First UX</li>
+              </ul>
+            </div>
+            <div class="service-action">
+              <a href="#contact" class="btn btn-secondary btn-sm" data-select-topic="UI / Frontend">
+                <span>Discuss</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="service-row">
+            <span class="service-num">03</span>
+            <h3 class="service-name">Mobile &amp; Connected Apps</h3>
+            <div class="service-detail">
+              Android applications in Kotlin &amp; Jetpack Compose, plus Bluetooth Low Energy
+              and IoT communication integrations.
+              <ul class="service-deliverables">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>BLE Services</li>
+                <li>API Integrations</li>
+              </ul>
+            </div>
+            <div class="service-action">
+              <a href="#contact" class="btn btn-secondary btn-sm" data-select-topic="Mobile / BLE">
+                <span>Discuss</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-heading-group">
+            <span class="eyebrow">04 / Contact</span>
+            <h2 class="section-title">Let’s build something useful.</h2>
+            <p class="section-lead">
+              Hiring for a junior full-stack role or planning a project? Send a short brief or grab
+              my resume directly.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="contact-direct-list">
+              <div class="contact-row">
+                <div>
+                  <span class="contact-row-label">Email</span>
+                  <a href="mailto:kielvincentalpapara@gmail.com" class="contact-row-value">
+                    kielvincentalpapara@gmail.com
+                  </a>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" id="copy-email-btn"
+                  data-copy="kielvincentalpapara@gmail.com">
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-row-label">Phone</span>
+                  <a href="tel:+639997112876" class="contact-row-value">+63 999 711 2876</a>
+                </div>
+                <a href="tel:+639997112876" class="btn btn-ghost btn-sm">Call</a>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-row-label">Location</span>
+                  <span class="contact-row-value">Las Piñas City, Philippines</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-actions-strip">
+              <a href="Kiel Cv.pdf" download class="btn btn-primary">
+                <i class="fa-regular fa-file-lines" aria-hidden="true"></i>
+                <span>Download Resume (PDF)</span>
+              </a>
+
+              <div class="social-row" aria-label="Social links">
+                <a href="https://github.com/bins971" target="_blank" rel="noopener noreferrer" class="btn-icon"
+                  aria-label="GitHub">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/kiel-vincent-alpapara-241615235/" target="_blank"
+                  rel="noopener noreferrer" class="btn-icon" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.facebook.com/kielvincentalapapara" target="_blank" rel="noopener noreferrer"
+                  class="btn-icon" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/super_kielll/" target="_blank" rel="noopener noreferrer"
+                  class="btn-icon" aria-label="Instagram">
+                  <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal">
+            <form id="contact-form">
+              <div class="field">
+                <label>What are we talking about?</label>
+                <div class="topic-chips" id="topic-chips" role="group" aria-label="Inquiry topic">
+                  <button type="button" class="topic-chip is-active" data-topic="Hiring / Job Role">Hiring / Job Role</button>
+                  <button type="button" class="topic-chip" data-topic="Full-Stack Web App">Full-Stack Web App</button>
+                  <button type="button" class="topic-chip" data-topic="UI / Frontend">UI / Frontend</button>
+                  <button type="button" class="topic-chip" data-topic="Mobile / BLE">Mobile / BLE</button>
+                </div>
+                <input type="hidden" name="topic" id="contact-topic" value="Hiring / Job Role" />
+              </div>
+
+              <div class="form-grid">
+                <div class="field">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Name" required />
+                </div>
+
+                <div class="field">
+                  <label for="contact-email">Your Email</label>
+                  <input type="email" id="contact-email" name="email" placeholder="Email" required />
+                </div>
+
+                <div class="field field--full">
+                  <label for="contact-message">Message</label>
+                  <textarea id="contact-message" name="message" rows="5"
+                    placeholder="Share a quick overview of the role, project scope, or timeline..." required></textarea>
+                </div>
+              </div>
+
+              <div class="form-footer">
+                <span class="form-status" id="form-status" role="status" aria-live="polite"></span>
+                <button type="submit" class="btn btn-accent btn-lg">
+                  <span>Send via Email</span>
+                  <span class="btn-arrow" aria-hidden="true">→</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="footer-year">2027</span> Kiel Vincent Alpapara</span>
+      <div style="display: flex; align-items: center; gap: 0.75rem;">
+        <button type="button" class="btn btn-ghost btn-sm" data-open-guide="overview">
+          Ask about Kiel
+        </button>
+        <a href="#top" class="btn btn-secondary btn-sm">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Understated Floating Trigger for Portfolio Guide -->
+  <button type="button" class="guide-fab" data-open-guide="overview" aria-label="Open Portfolio Guide">
+    <span class="guide-fab-dot" aria-hidden="true"></span>
+    <span class="guide-fab-label">Ask about Kiel</span>
+  </button>
+
+  <!-- Interactive Portfolio Guide Slide-Over Drawer -->
+  <div class="guide-drawer" id="guide-drawer" aria-hidden="true">
+    <div class="guide-backdrop" id="guide-backdrop"></div>
+    <aside class="guide-panel" role="dialog" aria-modal="true" aria-labelledby="guide-title">
+      <div class="guide-header">
+        <div>
+          <h2 id="guide-title">Portfolio Guide</h2>
+          <p>Direct answers on Kiel’s work, background &amp; pros/cons of hiring him.</p>
+        </div>
+        <button type="button" class="btn-icon" id="guide-close" aria-label="Close Portfolio Guide">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="guide-messages" id="guide-messages" aria-live="polite"></div>
+
+      <div class="guide-prompts" aria-label="Suggested questions">
+        <button type="button" class="guide-chip" data-prompt="What are the pros and cons of hiring Kiel?">
+          Pros &amp; cons of hiring
+        </button>
+        <button type="button" class="guide-chip" data-prompt="Give me a quick tour of the portfolio">
+          Portfolio tour
+        </button>
+        <button type="button" class="guide-chip" data-prompt="Tell me about Kiel">
+          About Kiel
+        </button>
+        <button type="button" class="guide-chip" data-prompt="What is Kiel's tech stack?">
+          Tech stack
+        </button>
+        <button type="button" class="guide-chip" data-prompt="Tell me about X-Icon Garage">
+          X-Icon Garage
+        </button>
+        <button type="button" class="guide-chip" data-prompt="How can I contact or hire Kiel?">
+          Contact &amp; CV
+        </button>
+      </div>
+
+      <form class="guide-input-bar" id="guide-form">
+        <label for="guide-input" class="sr-only">Ask a question about Kiel or his portfolio</label>
+        <input type="text" id="guide-input" placeholder="Ask about projects, skills, or pros/cons..."
+          autocomplete="off" />
+        <button type="submit" class="btn btn-primary btn-sm">Ask</button>
+      </form>
+    </aside>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
