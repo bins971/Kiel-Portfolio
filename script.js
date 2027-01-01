@@ -383,7 +383,7 @@
       if (formStatus) {
         formStatus.textContent = 'Opening your email app with this message ready to send…';
       }
-      window.location.href = `mailto:kielvincentalpapara@gmail.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:kielvincentalpapara003@gmail.com?subject=${subject}&body=${body}`;
     });
   }
 
@@ -583,7 +583,7 @@
       };
     }
 
-    // About Kiel / Background / Education
+    // About Kiel / Background / Education / Experience
     if (
       q.includes('about') ||
       q.includes('who') ||
@@ -594,16 +594,20 @@
       q.includes('college') ||
       q.includes('cvsu') ||
       q.includes('where') ||
-      q.includes('location')
+      q.includes('location') ||
+      q.includes('experience') ||
+      q.includes('ojt') ||
+      q.includes('intern') ||
+      q.includes('dv consulting')
     ) {
       return {
         label: 'About Kiel',
         html: `
-          <p><strong>Kiel Vincent B. Alpapara</strong> is a junior full-stack software developer based in <strong>Las Piñas City, Philippines</strong>.</p>
+          <p><strong>Kiel Vincent B. Alpapara</strong> is a junior web and systems developer based in <strong>Las Piñas City, Philippines</strong>.</p>
           <ul class="guide-bullets">
+            <li><strong>Internship (OJT):</strong> IT Intern at DV Consulting Inc., Muntinlupa City (August 2025 to October 2025).</li>
             <li><strong>Education:</strong> BS in Computer Science at Cavite State University, Bacoor (2022 to Present), and ICT Track graduate at Saint Francis of Assisi College, Las Piñas (2020 to 2022).</li>
-            <li><strong>Focus:</strong> IT roles and software development, building working web apps (React, Node.js, PostgreSQL, MongoDB) with clean UI, plus Android/Kotlin and BLE projects.</li>
-            <li><strong>Work style:</strong> Practical, product-focused, and transparent about trade-offs.</li>
+            <li><strong>Focus:</strong> IT roles and software development, building clean and practical business apps with React, Node.js, PostgreSQL, REST APIs, login flows, and role-based permissions, plus Android/Kotlin and BLE projects.</li>
           </ul>
         `,
         links: [
@@ -661,7 +665,7 @@
         html: `
           <p>Kiel is currently open to <strong>junior full-stack roles, IT roles, and scoped freelance projects</strong>.</p>
           <ul class="guide-bullets">
-            <li><strong>Email:</strong> kielvincentalpapara@gmail.com</li>
+            <li><strong>Email:</strong> kielvincentalpapara003@gmail.com</li>
             <li><strong>Phone:</strong> +63 999 711 2876</li>
             <li><strong>Location:</strong> Las Piñas City, Philippines (UTC+8, remote-friendly)</li>
           </ul>
