@@ -5,9 +5,7 @@
 (function () {
   'use strict';
 
-  /* ------------------------------------------------------------------------
-     1. Theme Toggle (Warm Editorial Light <-> Warm Obsidian Dark)
-     ------------------------------------------------------------------------ */
+
   const themeToggle = document.getElementById('theme-toggle');
   const themeIcon = document.getElementById('theme-icon');
 
